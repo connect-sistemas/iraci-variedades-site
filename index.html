@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Iraci Variedades — Perfumes Natura, Roupas, Brinquedos e Kits em Fortaleza/CE</title>
+<meta name="description" content="Iraci Variedades — perfumes Natura (Kaiak, Tododia, Una), cuidados e maquiagem, roupas, brinquedos, kits e cestas. Monte seu pedido e finalize pelo WhatsApp. Henrique Jorge, Fortaleza/CE.">
+<link rel="icon" href="img/logo-perfil.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --roxo:#7b2d8e; --roxo2:#5e1f6e; --magenta:#c13584; --rosa:#e75480;
+    --fundo:#fbf7fc; --cartao:#ffffff; --cinza:#6f6474; --linha:#ecd9f5;
+    --whats:#25d366; --whats-escuro:#1eb85a;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{font-family:'Inter',system-ui,sans-serif;background:var(--fundo);color:#2b2130;line-height:1.55}
+  img{display:block;max-width:100%}
+  a{color:inherit}
+  .script{font-family:'Great Vibes',cursive;font-weight:400}
+
+  /* ---------- topo ---------- */
+  header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.96);backdrop-filter:blur(8px);border-bottom:1px solid var(--linha)}
+  .topo{max-width:1180px;margin:0 auto;padding:10px 18px;display:flex;align-items:center;gap:16px}
+  .topo .logo{height:52px;width:52px;object-fit:cover;border-radius:12px}
+  .topo .marca{line-height:1.05}
+  .topo .marca .script{font-size:1.7rem;color:var(--roxo)}
+  .topo .marca small{display:block;font-size:.62rem;letter-spacing:.42em;font-weight:700;color:#2b2130}
+  .topo nav{margin-left:auto;display:flex;gap:22px;font-weight:600;font-size:.95rem}
+  .topo nav a{text-decoration:none}
+  .topo nav a:hover{color:var(--roxo)}
+  .btn-carrinho{margin-left:8px;background:var(--roxo);color:#fff;border:none;border-radius:999px;padding:10px 18px;font-weight:700;cursor:pointer;display:flex;align-items:center;gap:8px;font-size:.95rem}
+  .btn-carrinho:hover{background:var(--roxo2)}
+  .btn-carrinho .qtd{background:var(--magenta);color:#fff;border-radius:999px;min-width:22px;height:22px;display:inline-flex;align-items:center;justify-content:center;font-size:.8rem;padding:0 6px}
+  @media(max-width:640px){.topo nav{display:none}}
+
+  /* ---------- capa ---------- */
+  .capa{position:relative;color:#fff;text-align:center}
+  .capa .fundo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 22%}
+  .capa .veo{position:absolute;inset:0;background:linear-gradient(180deg,rgba(46,10,58,.55),rgba(46,10,58,.82))}
+  .capa .conteudo{position:relative;max-width:820px;margin:0 auto;padding:74px 20px 84px}
+  .capa .logo-capa{width:180px;height:180px;object-fit:cover;margin:0 auto 18px;border-radius:50%;border:4px solid rgba(255,255,255,.85);box-shadow:0 12px 34px rgba(0,0,0,.4)}
+  .capa h1{font-size:clamp(2rem,5.4vw,3.4rem);line-height:1.12;font-weight:800}
+  .capa h1 em{color:#f3b8dd;font-style:normal}
+  .capa p{margin:16px auto 28px;max-width:560px;color:#f6e9f8;font-size:1.06rem}
+  .acoes{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+  .btn{display:inline-flex;align-items:center;gap:9px;text-decoration:none;font-weight:700;border-radius:999px;padding:14px 26px;font-size:1rem;border:none;cursor:pointer;transition:.15s}
+  .btn-roxo{background:var(--roxo);color:#fff}
+  .btn-roxo:hover{background:var(--roxo2)}
+  .btn-magenta{background:var(--magenta);color:#fff}
+  .btn-magenta:hover{background:#a02a6c}
+  .btn-whats{background:var(--whats);color:#08351a}
+  .btn-whats:hover{background:var(--whats-escuro);color:#fff}
+
+  .faixa{background:var(--roxo2);color:#f3e4f7}
+  .faixa .dentro{max-width:1180px;margin:0 auto;padding:14px 18px;display:flex;gap:14px;justify-content:space-between;flex-wrap:wrap;font-size:.92rem;font-weight:600}
+  .faixa span{display:flex;align-items:center;gap:8px}
+  .faixa b{color:#f3b8dd}
+
+  /* ---------- seções ---------- */
+  section{max-width:1180px;margin:0 auto;padding:56px 18px 8px}
+  .titulo{text-align:center;margin-bottom:8px}
+  .titulo .script{font-size:2.4rem;color:var(--roxo);line-height:1}
+  .titulo h2{font-size:clamp(1.6rem,3.6vw,2.3rem);font-weight:800}
+  .titulo p{color:var(--cinza);max-width:560px;margin:8px auto 0}
+
+  .filtros{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin:26px 0 30px}
+  .filtro{border:1.5px solid var(--linha);background:#fff;border-radius:999px;padding:9px 20px;font-weight:600;cursor:pointer;font-size:.95rem}
+  .filtro.ativo{background:var(--roxo);color:#fff;border-color:var(--roxo)}
+
+  .grade{display:grid;grid-template-columns:repeat(auto-fill,minmax(258px,1fr));gap:22px}
+  .produto{background:var(--cartao);border:1px solid var(--linha);border-radius:18px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 3px 14px rgba(80,20,100,.06)}
+  .produto .foto{aspect-ratio:4/5;object-fit:cover;width:100%}
+  .produto .info{padding:16px 18px 18px;display:flex;flex-direction:column;gap:8px;flex:1}
+  .produto h3{font-size:1.06rem;line-height:1.3}
+  .produto .desc{color:var(--cinza);font-size:.9rem;flex:1}
+  .selo{display:inline-block;background:var(--magenta);color:#fff;font-size:.7rem;font-weight:800;letter-spacing:.08em;border-radius:999px;padding:3px 10px;text-transform:uppercase}
+  .preco{font-size:1.25rem;font-weight:800;color:var(--roxo)}
+  .preco .de{font-size:.92rem;color:#b3261e;font-weight:600;text-decoration:line-through;margin-right:8px}
+  .preco.consulta{font-size:1rem;color:var(--magenta)}
+  .tamanhos{display:flex;gap:6px;flex-wrap:wrap}
+  .tam{border:1.5px solid var(--linha);background:#fff;border-radius:10px;min-width:42px;padding:8px 6px;text-align:center;font-weight:700;cursor:pointer;font-size:.9rem}
+  .tam.sel{background:var(--roxo);border-color:var(--roxo);color:#fff}
+  .rotulo-tam{font-size:.8rem;font-weight:700;color:var(--cinza);text-transform:uppercase;letter-spacing:.06em}
+  .btn-add{margin-top:6px;background:var(--roxo);color:#fff;border:none;border-radius:12px;padding:13px;font-weight:700;cursor:pointer;font-size:.98rem;width:100%}
+  .btn-add:hover{background:var(--magenta)}
+
+  .galeria{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:16px;margin-top:26px}
+  .galeria img{border-radius:16px;aspect-ratio:4/5;object-fit:cover;width:100%}
+
+  .sobre{display:grid;grid-template-columns:1fr 1fr;gap:34px;align-items:center;margin-top:26px}
+  .sobre img{border-radius:20px;width:100%;aspect-ratio:4/5;object-fit:cover}
+  .sobre h3{font-size:1.5rem;margin-bottom:12px}
+  .sobre p{color:#453850;margin-bottom:12px}
+  @media(max-width:760px){.sobre{grid-template-columns:1fr}}
+
+  .local{background:var(--roxo2);color:#f6e9f8;border-radius:22px;padding:36px 30px;margin-top:26px;display:grid;grid-template-columns:1.2fr .8fr;gap:26px;align-items:center}
+  .local h3{color:#fff;font-size:1.5rem;margin-bottom:10px}
+  .local p{color:#e9d3f0}
+  .local .botoes{display:flex;flex-direction:column;gap:12px}
+  @media(max-width:760px){.local{grid-template-columns:1fr}}
+
+  footer{margin-top:64px;background:#2b0a33;color:#e6cdec}
+  footer .dentro{max-width:1180px;margin:0 auto;padding:40px 18px;display:flex;gap:26px;flex-wrap:wrap;align-items:center;justify-content:space-between}
+  footer .logo{height:64px;width:64px;object-fit:cover;border-radius:50%}
+  footer a{color:#f3b8dd;text-decoration:none;font-weight:600}
+  footer .fino{border-top:1px solid #47184f;text-align:center;padding:16px;font-size:.85rem;color:#b48fc0}
+
+  /* ---------- carrinho ---------- */
+  .fundo-modal{position:fixed;inset:0;background:rgba(30,5,40,.55);z-index:90;opacity:0;pointer-events:none;transition:.2s}
+  .fundo-modal.aberto{opacity:1;pointer-events:auto}
+  .carrinho{position:fixed;top:0;right:0;height:100dvh;width:min(430px,94vw);background:#fff;z-index:95;transform:translateX(105%);transition:.25s;display:flex;flex-direction:column;box-shadow:-8px 0 30px rgba(0,0,0,.25)}
+  .carrinho.aberto{transform:none}
+  .carrinho .cab{padding:18px 20px;border-bottom:1px solid var(--linha);display:flex;align-items:center;justify-content:space-between}
+  .carrinho .cab h3{font-size:1.2rem}
+  .fechar{background:none;border:none;font-size:1.5rem;cursor:pointer;line-height:1}
+  .itens{flex:1;overflow-y:auto;padding:14px 20px;display:flex;flex-direction:column;gap:14px}
+  .item{display:flex;gap:12px;border:1px solid var(--linha);border-radius:14px;padding:10px}
+  .item img{width:64px;height:80px;object-fit:cover;border-radius:10px}
+  .item .det{flex:1}
+  .item .det b{font-size:.95rem;display:block;line-height:1.3}
+  .item .det small{color:var(--cinza)}
+  .item .acoes-item{display:flex;align-items:center;gap:8px;margin-top:6px}
+  .qbtn{width:28px;height:28px;border-radius:8px;border:1.5px solid var(--linha);background:#fff;font-weight:800;cursor:pointer}
+  .remover{margin-left:auto;background:none;border:none;color:#b3261e;font-weight:700;cursor:pointer;font-size:.85rem}
+  .vazio{text-align:center;color:var(--cinza);padding:36px 10px}
+  .rodape-carrinho{border-top:1px solid var(--linha);padding:16px 20px 20px;display:flex;flex-direction:column;gap:10px}
+  .total-linha{display:flex;justify-content:space-between;font-weight:800;font-size:1.08rem}
+  .aviso{font-size:.83rem;color:var(--cinza)}
+  .campo{width:100%;border:1.5px solid var(--linha);border-radius:10px;padding:11px 12px;font:inherit;font-size:.95rem}
+  .btn-finalizar{background:var(--whats);color:#06381a;border:none;border-radius:12px;padding:15px;font-weight:800;font-size:1.02rem;cursor:pointer;width:100%}
+  .btn-finalizar:hover{background:var(--whats-escuro);color:#fff}
+  .btn-finalizar:disabled{background:#d8d8d8;color:#777;cursor:not-allowed}
+
+  /* ---------- whatsapp flutuante ---------- */
+  .whats-flut{position:fixed;right:20px;bottom:20px;z-index:80;width:62px;height:62px;border-radius:50%;background:var(--whats);display:flex;align-items:center;justify-content:center;box-shadow:0 8px 24px rgba(0,0,0,.3);transition:.15s}
+  .whats-flut:hover{transform:scale(1.07)}
+  .whats-flut svg{width:34px;height:34px;fill:#fff}
+
+  .toast{position:fixed;left:50%;bottom:96px;transform:translate(-50%,20px);background:var(--roxo2);color:#fff;padding:12px 22px;border-radius:999px;font-weight:600;z-index:120;opacity:0;pointer-events:none;transition:.25s}
+  .toast.visivel{opacity:1;transform:translate(-50%,0)}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="topo">
+    <img class="logo" src="img/logo-perfil.jpg" alt="Iraci Variedades">
+    <div class="marca"><span class="script">Iraci</span><small>VARIEDADES</small></div>
+    <nav>
+      <a href="#inicio">Início</a>
+      <a href="#catalogo">Catálogo</a>
+      <a href="#sobre">A Loja</a>
+      <a href="#localizacao">Localização</a>
+    </nav>
+    <button class="btn-carrinho" onclick="abrirCarrinho()">🛍️ Meu pedido <span class="qtd" id="qtdTopo">0</span></button>
+  </div>
+</header>
+
+<!-- CAPA -->
+<div class="capa" id="inicio">
+  <img class="fundo" src="img/macaquinho-plus.jpg" alt="Moda plus size na Iraci Variedades">
+  <div class="veo"></div>
+  <div class="conteudo">
+    <img class="logo-capa" src="img/logo-perfil.jpg" alt="Iraci Variedades">
+    <h1>Tudo que você procura, <em>num só lugar</em>.</h1>
+    <p>Perfumes Natura, cuidados e maquiagem, roupas, brinquedos, kits e cestas: escolha no catálogo, monte seu pedido e finalize direto no nosso WhatsApp.</p>
+    <div class="acoes">
+      <a class="btn btn-magenta" href="#catalogo">Ver o catálogo</a>
+      <a class="btn btn-whats" href="https://wa.me/5585985759810?text=Ol%C3%A1%2C%20Iraci%20Variedades!%20Vim%20pelo%20site%20e%20quero%20saber%20mais%20sobre%20os%20produtos." target="_blank" rel="noopener">Chamar no WhatsApp</a>
+    </div>
+  </div>
+</div>
+
+<div class="faixa">
+  <div class="dentro">
+    <span>💜 <b>Produtos reais</b>&nbsp;do nosso Instagram</span>
+    <span>💬 Pedido organizado no <b>WhatsApp da loja</b></span>
+    <span>📍 <b>Henrique Jorge — Fortaleza/CE</b></span>
+  </div>
+</div>
+
+<!-- CATÁLOGO -->
+<section id="catalogo">
+  <div class="titulo">
+    <div class="script">catálogo</div>
+    <h2>Nossos produtos</h2>
+    <p>Escolha os produtos e adicione ao pedido. No final, tudo chega organizado no nosso WhatsApp. Preços de oferta são das promoções vigentes — confirme no atendimento.</p>
+  </div>
+  <div class="filtros" id="filtros"></div>
+  <div class="grade" id="grade"></div>
+</section>
+
+<!-- GALERIA -->
+<section id="galeria">
+  <div class="titulo">
+    <div class="script">novidades</div>
+    <h2>Um pouco da loja</h2>
+    <p>Um pouco do que chega por aqui. Acompanhe tudo no <a href="https://www.instagram.com/iracivariedades_" target="_blank" rel="noopener" style="color:var(--roxo);font-weight:700">@iracivariedades_</a>.</p>
+  </div>
+  <div class="galeria">
+    <img src="img/brinquedos.jpg" alt="Seleção de brinquedos da Iraci Variedades">
+    <img src="img/conjunto-mr2.jpg" alt="Conjunto Mr2 — camisa e bermuda">
+    <img src="img/perfume-kaiak.jpg" alt="Perfume Kaiak Aventura Intensa — Natura">
+    <img src="img/kit-presente.jpg" alt="Produtos para montar kits e cestas de presente">
+  </div>
+</section>
+
+<!-- SOBRE -->
+<section id="sobre">
+  <div class="titulo">
+    <div class="script">a loja</div>
+    <h2>Iraci Variedades</h2>
+  </div>
+  <div class="sobre">
+    <img src="img/conjunto-mr2.jpg" alt="Conjunto Mr2 vendido na Iraci Variedades">
+    <div>
+      <h3>Sua lojinha de bairro no Henrique Jorge 💜</h3>
+      <p>A Iraci Variedades é a lojinha completa do bairro: perfumes Natura (Kaiak, Tododia, Una), cuidados e maquiagem, roupas masculinas e plus size, brinquedos pra criançada e kits e cestas de presente pra todas as datas.</p>
+      <p>Aqui no site você monta o pedido com calma — produto por produto — e a gente confirma tudo com você no WhatsApp, com o atendimento de sempre, de quem você já conhece.</p>
+      <a class="btn btn-roxo" href="https://www.instagram.com/iracivariedades_" target="_blank" rel="noopener">Seguir @iracivariedades_</a>
+    </div>
+  </div>
+</section>
+
+<!-- LOCALIZAÇÃO -->
+<section id="localizacao">
+  <div class="local">
+    <div>
+      <h3>Onde estamos</h3>
+      <p>📍 Rua Professor Edgar de Arruda, 1669 — Henrique Jorge<br>
+      Fortaleza/CE · CEP 60510-350<br>
+      Passe na loja ou chame no WhatsApp pra combinar sua retirada ou entrega.</p>
+    </div>
+    <div class="botoes">
+      <a class="btn btn-whats" href="https://wa.me/5585985759810?text=Ol%C3%A1%2C%20Iraci%20Variedades!%20Vim%20pelo%20site%20e%20quero%20atendimento." target="_blank" rel="noopener">Chamar no WhatsApp</a>
+      <a class="btn btn-magenta" href="https://www.google.com/maps/search/?api=1&query=Rua+Professor+Edgar+de+Arruda,+1669+-+Henrique+Jorge,+Fortaleza,+CE" target="_blank" rel="noopener">Como chegar (mapa)</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="dentro">
+    <img class="logo" src="img/logo-perfil.jpg" alt="Iraci Variedades">
+    <div>
+      <p><strong style="color:#fff">Iraci Variedades</strong> — Henrique Jorge, Fortaleza/CE</p>
+      <p>Instagram: <a href="https://www.instagram.com/iracivariedades_" target="_blank" rel="noopener">@iracivariedades_</a></p>
+      <p>WhatsApp: <a href="https://wa.me/5585985759810" target="_blank" rel="noopener">(85) 98575-9810</a></p>
+    </div>
+    <a class="btn btn-magenta" href="#catalogo">Montar meu pedido</a>
+  </div>
+  <div class="fino">Iraci Variedades © 2026 — Todos os direitos reservados.</div>
+</footer>
+
+<!-- CARRINHO -->
+<div class="fundo-modal" id="fundoModal" onclick="fecharCarrinho()"></div>
+<aside class="carrinho" id="carrinho" aria-label="Meu pedido">
+  <div class="cab">
+    <h3>🛍️ Meu pedido</h3>
+    <button class="fechar" onclick="fecharCarrinho()" aria-label="Fechar">×</button>
+  </div>
+  <div class="itens" id="itens"></div>
+  <div class="rodape-carrinho">
+    <input class="campo" id="nomeCliente" type="text" placeholder="Seu nome (opcional)">
+    <input class="campo" id="obsPedido" type="text" placeholder="Observações (opcional)">
+    <div class="total-linha"><span>Total dos itens com preço</span><span id="totalValor">R$ 0,00</span></div>
+    <p class="aviso" id="avisoConsulta"></p>
+    <button class="btn-finalizar" id="btnFinalizar" onclick="finalizarPedido()">Finalizar pedido no WhatsApp</button>
+  </div>
+</aside>
+
+<!-- WHATSAPP FLUTUANTE -->
+<a class="whats-flut" href="https://wa.me/5585985759810?text=Ol%C3%A1%2C%20Iraci%20Variedades!%20Vim%20pelo%20site%20e%20quero%20atendimento." target="_blank" rel="noopener" aria-label="Falar no WhatsApp">
+  <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 .8C7.6.8.8 7.6.8 16c0 2.7.7 5.3 2 7.6L.8 31.2l7.8-2c2.2 1.2 4.7 1.9 7.4 1.9 8.4 0 15.2-6.8 15.2-15.2S24.4.8 16 .8zm0 27.7c-2.4 0-4.7-.6-6.7-1.9l-.5-.3-4.6 1.2 1.2-4.5-.3-.5c-1.3-2-2-4.3-2-6.6C3.1 8.9 8.9 3.1 16 3.1S28.9 8.9 28.9 16 23.1 28.5 16 28.5zm8.3-7.5c-.5-.2-2.7-1.3-3.1-1.5-.4-.2-.7-.2-1 .2-.3.5-1.1 1.4-1.4 1.7-.3.3-.5.3-1 .1-.5-.2-1.9-.7-3.7-2.3-1.4-1.2-2.3-2.7-2.6-3.2-.3-.5 0-.7.2-1l.9-1.1c.2-.3.3-.5.5-.8.2-.3.1-.6 0-.8l-1.4-3.4c-.4-.9-.8-.8-1-.8h-.9c-.3 0-.8.1-1.2.6-.4.5-1.6 1.6-1.6 4s1.7 4.8 1.9 5.1c.2.3 3.3 5 8 7 .8.3 1.5.6 2 .7 1.4.5 1.7.4 2.3.3.7-.1 2.7-1.1 3-2.2.4-1.1.4-2 .3-2.2-.1-.2-.4-.3-.9-.5z"/></svg>
+</a>
+
+<div class="toast" id="toast">Adicionado ao pedido ✔</div>
+
+<script>
+const WHATS = '5585985759810';
+const PRODUTOS = [
+  {id:'kaiak', nome:'Perfume Kaiak Aventura Intensa — Natura', desc:'Desodorante colônia masculino 100 ml. Frescor extremo — o queridinho da Natura.', preco:119.90, de:185.90, img:'img/perfume-kaiak.jpg', cat:'Perfumes', tamanhos:null},
+  {id:'bodysplash', nome:'Body Splash Tododia — Natura', desc:'Ameixa e flor de baunilha ou cereja negra e praliné. 200 ml com válvula spray.', preco:59.90, de:87.90, img:'img/body-splash-tododia.jpg', cat:'Cuidados e Make', tamanhos:null},
+  {id:'batom', nome:'Batom Una Extremo Conforto FPS 25 — Natura', desc:'Cores roxo 8-C, rosa 2-C e laranja nº 1. Conforto o dia todo.', preco:36.90, de:49.90, img:'img/batom-una.jpg', cat:'Cuidados e Make', tamanhos:null},
+  {id:'conjunto-mr2', nome:'Conjunto Mr2 — Camisa + Bermuda', desc:'Camisa de manga longa + bermuda de moletom Mr2. Na foto, o conjunto no tamanho G.', preco:null, de:null, img:'img/conjunto-mr2.jpg', cat:'Roupas', tamanhos:['P','M','G','GG']},
+  {id:'macaquinho', nome:'Macaquinho Plus Size Estampado', desc:'Macaquinho pantacourt estampado com faixa na cintura. Linha plus size.', preco:null, de:null, img:'img/macaquinho-plus.jpg', cat:'Roupas', tamanhos:['G','GG','G1','G2']},
+  {id:'brinquedos', nome:'Brinquedos — Bonecas, Carrinhos e Kits', desc:'Bonecas, carrinhos, trenzinhos, kits espaciais e muito mais pra criançada.', preco:null, de:null, img:'img/brinquedos.jpg', cat:'Brinquedos', tamanhos:null},
+  {id:'kit', nome:'Kits e Cestas de Presente', desc:'Monte o presente com perfumes, cuidados e mimos da loja — a gente monta a cesta do seu jeito.', preco:null, de:null, img:'img/kit-presente.jpg', cat:'Kits e Cestas', tamanhos:null}
+];
+const dinheiro = v => v.toLocaleString('pt-BR',{style:'currency',currency:'BRL'});
+
+let carrinho = {};           // chave: id|tamanho -> {id, tamanho, qtd}
+let tamSel = {};             // tamanho selecionado por produto (só roupas)
+PRODUTOS.forEach(p => { if(p.tamanhos) tamSel[p.id] = p.tamanhos.includes('G') ? 'G' : p.tamanhos[0]; });
+let filtroAtual = 'Todos';
+
+/* ---------- filtros + grade ---------- */
+function montarFiltros(){
+  const cats = ['Todos', ...new Set(PRODUTOS.map(p=>p.cat))];
+  document.getElementById('filtros').innerHTML = cats.map(c =>
+    `<button class="filtro ${c===filtroAtual?'ativo':''}" onclick="filtrar('${c}')">${c}</button>`).join('');
+}
+function filtrar(c){ filtroAtual = c; montarFiltros(); montarGrade(); }
+
+function blocoPreco(p){
+  if(p.preco){
+    return `<div><span class="selo">Oferta</span><div class="preco"><span class="de">${dinheiro(p.de)}</span>${dinheiro(p.preco)}</div></div>`;
+  }
+  return `<div class="preco consulta">Preço sob consulta no WhatsApp</div>`;
+}
+function blocoTamanhos(p){
+  if(!p.tamanhos) return '';
+  return `<div>
+    <div class="rotulo-tam">Tamanho</div>
+    <div class="tamanhos">${p.tamanhos.map(t =>
+      `<button class="tam ${tamSel[p.id]===t?'sel':''}" onclick="selTam('${p.id}','${t}')">${t}</button>`).join('')}
+    </div>
+  </div>`;
+}
+function montarGrade(){
+  const lista = PRODUTOS.filter(p => filtroAtual==='Todos' || p.cat===filtroAtual);
+  document.getElementById('grade').innerHTML = lista.map(p => `
+    <article class="produto">
+      <img class="foto" src="${p.img}" alt="${p.nome}" loading="lazy">
+      <div class="info">
+        <h3>${p.nome}</h3>
+        <p class="desc">${p.desc}</p>
+        ${blocoPreco(p)}
+        ${blocoTamanhos(p)}
+        <button class="btn-add" onclick="adicionar('${p.id}')">Adicionar ao pedido</button>
+      </div>
+    </article>`).join('');
+}
+function selTam(id, t){ tamSel[id] = t; montarGrade(); }
+
+/* ---------- carrinho ---------- */
+function adicionar(id){
+  const p = PRODUTOS.find(x=>x.id===id);
+  const tam = p.tamanhos ? tamSel[id] : '';
+  const chave = id + '|' + tam;
+  if(!carrinho[chave]) carrinho[chave] = {id, tamanho: tam, qtd: 0};
+  carrinho[chave].qtd++;
+  atualizarCarrinho();
+  const toast = document.getElementById('toast');
+  toast.classList.add('visivel');
+  setTimeout(()=>toast.classList.remove('visivel'), 1600);
+}
+function mudarQtd(chave, delta){
+  carrinho[chave].qtd += delta;
+  if(carrinho[chave].qtd <= 0) delete carrinho[chave];
+  atualizarCarrinho();
+}
+function removerItem(chave){ delete carrinho[chave]; atualizarCarrinho(); }
+
+function atualizarCarrinho(){
+  const chaves = Object.keys(carrinho);
+  const totalQtd = chaves.reduce((s,c)=>s+carrinho[c].qtd,0);
+  document.getElementById('qtdTopo').textContent = totalQtd;
+
+  const box = document.getElementById('itens');
+  if(!chaves.length){
+    box.innerHTML = '<div class="vazio">Seu pedido está vazio.<br>Escolha seus produtos no catálogo 💜</div>';
+  } else {
+    box.innerHTML = chaves.map(chave => {
+      const it = carrinho[chave];
+      const p = PRODUTOS.find(x=>x.id===it.id);
+      return `<div class="item">
+        <img src="${p.img}" alt="${p.nome}">
+        <div class="det">
+          <b>${p.nome}</b>
+          <small>${it.tamanho ? 'Tamanho ' + it.tamanho + ' · ' : ''}${p.preco ? dinheiro(p.preco)+' un.' : 'preço sob consulta'}</small>
+          <div class="acoes-item">
+            <button class="qbtn" onclick="mudarQtd('${chave}',-1)">−</button>
+            <strong>${it.qtd}</strong>
+            <button class="qbtn" onclick="mudarQtd('${chave}',1)">+</button>
+            <button class="remover" onclick="removerItem('${chave}')">remover</button>
+          </div>
+        </div>
+      </div>`;
+    }).join('');
+  }
+
+  let total = 0, temConsulta = false;
+  chaves.forEach(c => {
+    const it = carrinho[c];
+    const p = PRODUTOS.find(x=>x.id===it.id);
+    if(p.preco) total += p.preco * it.qtd; else temConsulta = true;
+  });
+  document.getElementById('totalValor').textContent = dinheiro(total);
+  document.getElementById('avisoConsulta').textContent = temConsulta
+    ? '⚠️ Seu pedido tem itens com preço sob consulta — a loja confirma os valores com você no WhatsApp.'
+    : '';
+  document.getElementById('btnFinalizar').disabled = !chaves.length;
+}
+
+function abrirCarrinho(){
+  document.getElementById('carrinho').classList.add('aberto');
+  document.getElementById('fundoModal').classList.add('aberto');
+}
+function fecharCarrinho(){
+  document.getElementById('carrinho').classList.remove('aberto');
+  document.getElementById('fundoModal').classList.remove('aberto');
+}
+
+function finalizarPedido(){
+  const chaves = Object.keys(carrinho);
+  if(!chaves.length) return;
+  const nome = document.getElementById('nomeCliente').value.trim();
+  const obs  = document.getElementById('obsPedido').value.trim();
+  let linhas = ['Olá, Iraci Variedades! 💜 Quero fazer um pedido pelo site:', ''];
+  let total = 0;
+  chaves.forEach((c, i) => {
+    const it = carrinho[c];
+    const p = PRODUTOS.find(x=>x.id===it.id);
+    const tam = it.tamanho ? ` — Tam. ${it.tamanho}` : '';
+    if(p.preco){
+      total += p.preco * it.qtd;
+      linhas.push(`${i+1}) ${p.nome}${tam} — Qtd. ${it.qtd} — ${dinheiro(p.preco*it.qtd)}`);
+    } else {
+      linhas.push(`${i+1}) ${p.nome}${tam} — Qtd. ${it.qtd} — (preço a consultar)`);
+    }
+  });
+  linhas.push('');
+  if(total > 0) linhas.push(`Total dos itens com preço: ${dinheiro(total)}`);
+  if(nome) linhas.push(`Nome: ${nome}`);
+  if(obs)  linhas.push(`Observações: ${obs}`);
+  linhas.push('', 'Aguardo a confirmação. Obrigada!');
+  window.open(`https://wa.me/${WHATS}?text=${encodeURIComponent(linhas.join('\n'))}`, '_blank');
+}
+
+montarFiltros();
+montarGrade();
+atualizarCarrinho();
+</script>
+</body>
+</html>
