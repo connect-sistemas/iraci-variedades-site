@@ -5,8 +5,63 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Iraci Variedades — Perfumes Natura, Roupas, Brinquedos e Kits em Fortaleza/CE</title>
 <meta name="description" content="Iraci Variedades — perfumes Natura (Kaiak, Tododia, Una), cuidados e maquiagem, roupas, brinquedos, kits e cestas. Monte seu pedido e finalize pelo WhatsApp. Henrique Jorge, Fortaleza/CE.">
+<link rel="canonical" href="https://connect-sistemas.github.io/iraci-variedades-site/">
+<meta name="theme-color" content="#5e1f6e">
+<meta name="robots" content="index, follow">
+
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="Iraci Variedades">
+<meta property="og:title" content="Iraci Variedades — Perfumes Natura, Roupas, Brinquedos e Kits em Fortaleza/CE">
+<meta property="og:description" content="Perfumes Natura, cuidados e maquiagem, roupas, brinquedos, kits e cestas. Monte seu pedido e finalize pelo WhatsApp. Henrique Jorge, Fortaleza/CE.">
+<meta property="og:url" content="https://connect-sistemas.github.io/iraci-variedades-site/">
+<meta property="og:image" content="https://connect-sistemas.github.io/iraci-variedades-site/img/macaquinho-plus.jpg">
+<meta property="og:image:alt" content="Moda plus size na Iraci Variedades">
+
+<!-- Twitter -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Iraci Variedades — Perfumes Natura, Roupas, Brinquedos e Kits em Fortaleza/CE">
+<meta name="twitter:description" content="Monte seu pedido no catálogo e finalize pelo WhatsApp. Henrique Jorge, Fortaleza/CE.">
+<meta name="twitter:image" content="https://connect-sistemas.github.io/iraci-variedades-site/img/macaquinho-plus.jpg">
+
+<!-- Dados da loja para o Google (SEO local) -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Store",
+  "name": "Iraci Variedades",
+  "description": "Loja de variedades no Henrique Jorge, Fortaleza/CE: perfumes Natura (Kaiak, Tododia, Una), cuidados pessoais, maquiagem, roupas, brinquedos, kits e cestas de presente. Pedidos pelo WhatsApp.",
+  "url": "https://connect-sistemas.github.io/iraci-variedades-site/",
+  "image": "https://connect-sistemas.github.io/iraci-variedades-site/img/logo-perfil.jpg",
+  "logo": "https://connect-sistemas.github.io/iraci-variedades-site/img/logo-perfil.jpg",
+  "telephone": "+55 85 98575-9810",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Rua Professor Edgar de Arruda, 1669 — Henrique Jorge",
+    "addressLocality": "Fortaleza",
+    "addressRegion": "CE",
+    "postalCode": "60510-350",
+    "addressCountry": "BR"
+  },
+  "sameAs": [
+    "https://www.instagram.com/iracivariedades_"
+  ]
+}
+</script>
+
+<!-- PWA -->
+<link rel="manifest" href="manifest.json">
 <link rel="icon" href="img/logo-perfil.jpg">
+<link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Iraci Variedades">
+
+<link rel="preload" as="image" href="img/macaquinho-plus.jpg" fetchpriority="high">
 <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
   :root{
@@ -96,10 +151,13 @@
   .sobre p{color:#453850;margin-bottom:12px}
   @media(max-width:760px){.sobre{grid-template-columns:1fr}}
 
-  .local{background:var(--roxo2);color:#f6e9f8;border-radius:22px;padding:36px 30px;margin-top:26px;display:grid;grid-template-columns:1.2fr .8fr;gap:26px;align-items:center}
+  .local{background:var(--roxo2);color:#f6e9f8;border-radius:22px;padding:36px 30px;margin-top:26px;display:grid;grid-template-columns:1fr 1fr;gap:26px;align-items:stretch}
   .local h3{color:#fff;font-size:1.5rem;margin-bottom:10px}
   .local p{color:#e9d3f0}
-  .local .botoes{display:flex;flex-direction:column;gap:12px}
+  .local .botoes{display:flex;flex-direction:column;gap:12px;margin-top:18px}
+  .local .botoes .btn{justify-content:center}
+  .mapa{border-radius:16px;overflow:hidden;min-height:300px;background:#3c1145}
+  .mapa iframe{width:100%;height:100%;min-height:300px;border:0;display:block}
   @media(max-width:760px){.local{grid-template-columns:1fr}}
 
   footer{margin-top:64px;background:#2b0a33;color:#e6cdec}
@@ -161,7 +219,7 @@
 
 <!-- CAPA -->
 <div class="capa" id="inicio">
-  <img class="fundo" src="img/macaquinho-plus.jpg" alt="Moda plus size na Iraci Variedades">
+  <img class="fundo" src="img/macaquinho-plus.jpg" alt="Moda plus size na Iraci Variedades" fetchpriority="high">
   <div class="veo"></div>
   <div class="conteudo">
     <img class="logo-capa" src="img/logo-perfil.jpg" alt="Iraci Variedades">
@@ -201,10 +259,10 @@
     <p>Um pouco do que chega por aqui. Acompanhe tudo no <a href="https://www.instagram.com/iracivariedades_" target="_blank" rel="noopener" style="color:var(--roxo);font-weight:700">@iracivariedades_</a>.</p>
   </div>
   <div class="galeria">
-    <img src="img/brinquedos.jpg" alt="Seleção de brinquedos da Iraci Variedades">
-    <img src="img/conjunto-mr2.jpg" alt="Conjunto Mr2 — camisa e bermuda">
-    <img src="img/perfume-kaiak.jpg" alt="Perfume Kaiak Aventura Intensa — Natura">
-    <img src="img/kit-presente.jpg" alt="Produtos para montar kits e cestas de presente">
+    <img src="img/brinquedos.jpg" alt="Seleção de brinquedos da Iraci Variedades" loading="lazy" decoding="async">
+    <img src="img/conjunto-mr2.jpg" alt="Conjunto Mr2 — camisa e bermuda" loading="lazy" decoding="async">
+    <img src="img/perfume-kaiak.jpg" alt="Perfume Kaiak Aventura Intensa — Natura" loading="lazy" decoding="async">
+    <img src="img/kit-presente.jpg" alt="Produtos para montar kits e cestas de presente" loading="lazy" decoding="async">
   </div>
 </section>
 
@@ -215,7 +273,7 @@
     <h2>Iraci Variedades</h2>
   </div>
   <div class="sobre">
-    <img src="img/conjunto-mr2.jpg" alt="Conjunto Mr2 vendido na Iraci Variedades">
+    <img src="img/conjunto-mr2.jpg" alt="Conjunto Mr2 vendido na Iraci Variedades" loading="lazy" decoding="async">
     <div>
       <h3>Sua lojinha de bairro no Henrique Jorge 💜</h3>
       <p>A Iraci Variedades é a lojinha completa do bairro: perfumes Natura (Kaiak, Tododia, Una), cuidados e maquiagem, roupas masculinas e plus size, brinquedos pra criançada e kits e cestas de presente pra todas as datas.</p>
@@ -227,16 +285,25 @@
 
 <!-- LOCALIZAÇÃO -->
 <section id="localizacao">
+  <div class="titulo">
+    <div class="script">localização</div>
+    <h2>Onde estamos</h2>
+    <p>Loja de variedades no Henrique Jorge, em Fortaleza/CE. Passe na loja ou chame no WhatsApp pra combinar sua retirada ou entrega.</p>
+  </div>
   <div class="local">
     <div>
-      <h3>Onde estamos</h3>
+      <h3>Iraci Variedades</h3>
       <p>📍 Rua Professor Edgar de Arruda, 1669 — Henrique Jorge<br>
-      Fortaleza/CE · CEP 60510-350<br>
-      Passe na loja ou chame no WhatsApp pra combinar sua retirada ou entrega.</p>
+      Fortaleza/CE · CEP 60510-350<br><br>
+      💬 WhatsApp: (85) 98575-9810<br>
+      📸 Instagram: @iracivariedades_</p>
+      <div class="botoes">
+        <a class="btn btn-whats" href="https://wa.me/5585985759810?text=Ol%C3%A1%2C%20Iraci%20Variedades!%20Vim%20pelo%20site%20e%20quero%20atendimento." target="_blank" rel="noopener">Chamar no WhatsApp</a>
+        <a class="btn btn-magenta" href="https://www.google.com/maps/search/?api=1&query=Rua+Professor+Edgar+de+Arruda,+1669+-+Henrique+Jorge,+Fortaleza,+CE" target="_blank" rel="noopener">Como chegar (mapa)</a>
+      </div>
     </div>
-    <div class="botoes">
-      <a class="btn btn-whats" href="https://wa.me/5585985759810?text=Ol%C3%A1%2C%20Iraci%20Variedades!%20Vim%20pelo%20site%20e%20quero%20atendimento." target="_blank" rel="noopener">Chamar no WhatsApp</a>
-      <a class="btn btn-magenta" href="https://www.google.com/maps/search/?api=1&query=Rua+Professor+Edgar+de+Arruda,+1669+-+Henrique+Jorge,+Fortaleza,+CE" target="_blank" rel="noopener">Como chegar (mapa)</a>
+    <div class="mapa">
+      <iframe title="Iraci Variedades no Google Maps — loja de variedades no Henrique Jorge, Fortaleza/CE" src="https://maps.google.com/maps?q=Rua%20Professor%20Edgar%20de%20Arruda%2C%201669%20-%20Henrique%20Jorge%2C%20Fortaleza%20-%20CE%2C%2060510-350&t=&z=16&ie=UTF8&iwloc=&output=embed" loading="lazy" allowfullscreen referrerpolicy="no-referrer-when-downgrade"></iframe>
     </div>
   </div>
 </section>
@@ -323,7 +390,7 @@ function montarGrade(){
   const lista = PRODUTOS.filter(p => filtroAtual==='Todos' || p.cat===filtroAtual);
   document.getElementById('grade').innerHTML = lista.map(p => `
     <article class="produto">
-      <img class="foto" src="${p.img}" alt="${p.nome}" loading="lazy">
+      <img class="foto" src="${p.img}" alt="${p.nome}" loading="lazy" decoding="async">
       <div class="info">
         <h3>${p.nome}</h3>
         <p class="desc">${p.desc}</p>
@@ -433,6 +500,13 @@ function finalizarPedido(){
 montarFiltros();
 montarGrade();
 atualizarCarrinho();
+</script>
+<script>
+if ('serviceWorker' in navigator) {
+  window.addEventListener('load', () => {
+    navigator.serviceWorker.register('sw.js').catch(() => {});
+  });
+}
 </script>
 </body>
 </html>

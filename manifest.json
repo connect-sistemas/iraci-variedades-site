@@ -1,0 +1,17 @@
+{
+  "name": "Iraci Variedades",
+  "short_name": "Iraci Variedades",
+  "description": "Iraci Variedades — perfumes Natura, cuidados e maquiagem, roupas, brinquedos, kits e cestas. Monte seu pedido e finalize pelo WhatsApp. Henrique Jorge, Fortaleza/CE.",
+  "lang": "pt-BR",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#fbf7fc",
+  "theme_color": "#5e1f6e",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
